@@ -1,0 +1,76 @@
+{
+  "data_execucao": "2026-11-27 09:24:33",
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "plataforma": "Windows-11-10.0.26300-SP0",
+  "processador": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "nucleos_logicos": 8,
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "scipy": "1.16.1",
+  "scikit_learn": "1.7.1",
+  "semente_base": 42,
+  "n_blocos": 10,
+  "tamanho_teste": 77,
+  "n_medicoes_tempo": 20,
+  "dobras_cv": 5,
+  "grades": {
+    "Arvore de Decisao": {
+      "max_depth": [
+        3,
+        5,
+        10
+      ],
+      "min_samples_leaf": [
+        5,
+        1
+      ],
+      "criterion": [
+        "gini",
+        "entropy"
+      ]
+    },
+    "Random Forest": {
+      "n_estimators": [
+        100,
+        300
+      ],
+      "max_depth": [
+        5,
+        10,
+        null
+      ],
+      "min_samples_leaf": [
+        3,
+        1
+      ]
+    },
+    "SVM": {
+      "clf__C": [
+        0.1,
+        1,
+        10,
+        100
+      ],
+      "clf__gamma": [
+        0.01,
+        0.1,
+        1
+      ]
+    },
+    "k-NN": {
+      "clf__n_neighbors": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        15
+      ],
+      "clf__weights": [
+        "uniform",
+        "distance"
+      ]
+    }
+  },
+  "modo_teste_sintetico": false
+}
