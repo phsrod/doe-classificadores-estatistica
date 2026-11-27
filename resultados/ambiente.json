@@ -1,5 +1,5 @@
 {
-  "data_execucao": "2026-11-27 09:24:33",
+  "data_execucao": "2026-11-27 09:55:36",
   "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
   "plataforma": "Windows-11-10.0.26300-SP0",
   "processador": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
@@ -10,9 +10,10 @@
   "scikit_learn": "1.7.1",
   "semente_base": 42,
   "n_blocos": 10,
-  "tamanho_teste": 77,
+  "tamanho_teste_bloco": 381,
+  "tamanho_treino_bloco": 3429,
   "n_medicoes_tempo": 20,
-  "dobras_cv": 5,
+  "dobras_cv_busca_grade": 5,
   "grades": {
     "Arvore de Decisao": {
       "max_depth": [

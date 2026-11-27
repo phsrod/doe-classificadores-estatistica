@@ -5,9 +5,10 @@ Base: UCI Rice (Cammeo and Osmancik), id 545 -- 3810 amostras, 7 atributos.
 
 Desenho (conforme Parcial 01):
   * Fator: algoritmo (Árvore de Decisão, Random Forest, SVM-RBF, k-NN)
-  * Blocos: 10 blocos disjuntos e estratificados de 381 registros;
-    cada bloco -> 304 treino / 77 teste (estratificado). Mesmas partições
-    para os 4 algoritmos.
+  * Blocos: validação cruzada externa estratificada de 10 dobras. Em cada
+    bloco, uma dobra (381 registros) é o conjunto de teste e as outras 9
+    (3429 registros) são o treino. Os testes dos blocos são disjuntos; os
+    treinos se sobrepõem (8/9 em comum). Mesmas partições para os 4 algoritmos.
   * Hiperparâmetros: busca em grade (12 configurações por algoritmo),
     CV estratificada de 5 dobras, critério F1 macro, refit no treino do bloco.
   * Tempo de treino: 1 ajuste de aquecimento + 20 ajustes cronometrados com
@@ -47,7 +48,7 @@ import sklearn
 from sklearn.base import clone
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, f1_score
-from sklearn.model_selection import GridSearchCV, StratifiedKFold, train_test_split
+from sklearn.model_selection import GridSearchCV, StratifiedKFold
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
@@ -59,8 +60,7 @@ RAIZ_PROJETO = Path(__file__).resolve().parent.parent
 CAMINHO_DADOS = RAIZ_PROJETO / "dataset" / "Rice_Cammeo_Osmancik.arff"  # .arff/.xlsx/.csv; None = baixa via ucimlrepo
 PASTA_SAIDA = RAIZ_PROJETO / "resultados"
 SEMENTE_BASE = 42
-N_BLOCOS = 10
-TAM_TESTE = 77          # 304 treino + 77 teste = 381 por bloco
+N_BLOCOS = 10           # dobras da validação cruzada externa (= número de blocos)
 N_MEDICOES = 20         # medições de tempo por (bloco, algoritmo)
 N_DOBRAS = 5            # dobras da validação cruzada na busca em grade
 MODO_TESTE = False      # True = dados sintéticos e 3 medições (só para verificar o código)
@@ -144,7 +144,7 @@ def carregar_dados(caminho=None, sintetico=False):
 
 
 def criar_blocos(y, semente):
-    """10 blocos disjuntos e estratificados (StratifiedKFold: dobras de teste)."""
+    """Dobras de teste de uma validação cruzada estratificada (testes disjuntos)."""
     skf = StratifiedKFold(n_splits=N_BLOCOS, shuffle=True, random_state=semente)
     return [idx for _, idx in skf.split(np.zeros(len(y)), y)]
 
@@ -172,15 +172,18 @@ def cronometrar(modelo, Xtr, ytr, n_medicoes):
 
 def rodar_bloco(b, idx_bloco, X, y, n_medicoes, log):
     semente = SEMENTE_BASE + b
-    Xb, yb = X.iloc[idx_bloco].reset_index(drop=True), y[idx_bloco]
-    Xtr, Xte, ytr, yte = train_test_split(Xb, yb, test_size=TAM_TESTE,
-                                          stratify=yb, random_state=semente)
-    assert len(Xtr) == len(Xb) - TAM_TESTE and len(Xte) == TAM_TESTE
+    # teste = dobra do bloco; treino = todas as demais dobras
+    idx_teste = np.asarray(idx_bloco)
+    idx_treino = np.setdiff1d(np.arange(len(y)), idx_teste)
+    assert len(np.intersect1d(idx_treino, idx_teste)) == 0
+    assert len(idx_treino) + len(idx_teste) == len(y)
+    Xtr, ytr = X.iloc[idx_treino].reset_index(drop=True), y[idx_treino]
+    Xte, yte = X.iloc[idx_teste].reset_index(drop=True), y[idx_teste]
 
     algoritmos = definir_algoritmos(semente)
     ordem = list(algoritmos)
     random.Random(semente).shuffle(ordem)           # ordem aleatória por bloco
-    log(f"  bloco {b + 1:02d}: ordem = {ordem}")
+    log(f"  bloco {b + 1:02d}: treino={len(Xtr)} teste={len(Xte)} ordem = {ordem}")
 
     # mesma CV para os 4 algoritmos dentro do bloco
     cv = StratifiedKFold(n_splits=N_DOBRAS, shuffle=True, random_state=semente)
@@ -233,7 +236,8 @@ def main():
     assert not X.isna().any().any(), "Há valores ausentes"
 
     blocos = criar_blocos(y, SEMENTE_BASE)
-    log(f"Blocos: {len(blocos)} x {[len(b) for b in blocos][:3]}... registros")
+    log(f"Blocos (dobras de teste): {len(blocos)} x {sorted({len(b) for b in blocos})} registros; "
+        f"treino por bloco = {len(y) - len(blocos[0])}")
 
     amb = {
         "data_execucao": time.strftime("%Y-%m-%d %H:%M:%S"),
@@ -241,8 +245,9 @@ def main():
         "processador": platform.processor(), "nucleos_logicos": os.cpu_count(),
         "numpy": np.__version__, "pandas": pd.__version__, "scipy": scipy.__version__,
         "scikit_learn": sklearn.__version__,
-        "semente_base": SEMENTE_BASE, "n_blocos": N_BLOCOS, "tamanho_teste": TAM_TESTE,
-        "n_medicoes_tempo": n_med, "dobras_cv": N_DOBRAS,
+        "semente_base": SEMENTE_BASE, "n_blocos": N_BLOCOS,
+        "tamanho_teste_bloco": len(blocos[0]), "tamanho_treino_bloco": len(y) - len(blocos[0]),
+        "n_medicoes_tempo": n_med, "dobras_cv_busca_grade": N_DOBRAS,
         "grades": {n: g for n, (_, g) in definir_algoritmos(0).items()},
         "modo_teste_sintetico": MODO_TESTE,
     }
