@@ -1,0 +1,22 @@
+resposta,alvo,p_shapiro,rejeita
+f1_macro,residuos,0.7445778933560563,False
+f1_macro,dif Arvore de Decisao - Random Forest,0.9264446849940089,False
+f1_macro,dif Arvore de Decisao - SVM,0.09460720324008039,False
+f1_macro,dif Arvore de Decisao - k-NN,0.11707861921865437,False
+f1_macro,dif Random Forest - SVM,0.4278138073740809,False
+f1_macro,dif Random Forest - k-NN,0.8705661890915068,False
+f1_macro,dif SVM - k-NN,0.9684144048545132,False
+acuracia,residuos,0.7881642328282281,False
+acuracia,dif Arvore de Decisao - Random Forest,0.7336873014861658,False
+acuracia,dif Arvore de Decisao - SVM,0.05712661742370778,False
+acuracia,dif Arvore de Decisao - k-NN,0.09728514615556581,False
+acuracia,dif Random Forest - SVM,0.3919609749031877,False
+acuracia,dif Random Forest - k-NN,0.8582360586542225,False
+acuracia,dif SVM - k-NN,0.9295051640854035,False
+tempo_ms,residuos,2.8042711547071227e-05,True
+tempo_ms,dif Arvore de Decisao - Random Forest,9.949944482894662e-05,True
+tempo_ms,dif Arvore de Decisao - SVM,0.007313852555293761,True
+tempo_ms,dif Arvore de Decisao - k-NN,0.2227263803701371,False
+tempo_ms,dif Random Forest - SVM,0.0004312113215652272,True
+tempo_ms,dif Random Forest - k-NN,0.00010195315967395496,True
+tempo_ms,dif SVM - k-NN,0.004245620313871991,True

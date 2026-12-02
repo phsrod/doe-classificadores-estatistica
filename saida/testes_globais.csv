@@ -1,0 +1,4 @@
+resposta,teste_principal,p_principal,p_ajustado_holm,rejeita_H0_5pct
+f1_macro,ANOVA,0.07195458395828452,,False
+acuracia,ANOVA,0.07395423621766867,0.07395423621766867,False
+tempo_ms,Friedman,1e-05,2e-05,True

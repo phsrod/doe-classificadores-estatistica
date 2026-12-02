@@ -1,0 +1,801 @@
+bloco,algoritmo,medicao,tempo_ms
+1,SVM,1,118.1618
+1,SVM,2,115.081
+1,SVM,3,165.0359
+1,SVM,4,139.6261
+1,SVM,5,132.2814
+1,SVM,6,128.0996
+1,SVM,7,125.4086
+1,SVM,8,124.8583
+1,SVM,9,118.4004
+1,SVM,10,116.0667
+1,SVM,11,116.8254
+1,SVM,12,117.0118
+1,SVM,13,113.364
+1,SVM,14,114.9944
+1,SVM,15,114.141
+1,SVM,16,116.4394
+1,SVM,17,116.7354
+1,SVM,18,111.8373
+1,SVM,19,135.2174
+1,SVM,20,142.7493
+1,Random Forest,1,440.3925
+1,Random Forest,2,1019.9397
+1,Random Forest,3,1070.6754
+1,Random Forest,4,1026.5246
+1,Random Forest,5,762.5508
+1,Random Forest,6,365.6176
+1,Random Forest,7,421.5289
+1,Random Forest,8,420.7886
+1,Random Forest,9,307.6765
+1,Random Forest,10,367.9468
+1,Random Forest,11,288.0635
+1,Random Forest,12,282.1341
+1,Random Forest,13,292.8069
+1,Random Forest,14,308.1722
+1,Random Forest,15,284.161
+1,Random Forest,16,300.6804
+1,Random Forest,17,314.3867
+1,Random Forest,18,288.1813
+1,Random Forest,19,309.5965
+1,Random Forest,20,309.6562
+1,k-NN,1,3.4528
+1,k-NN,2,3.3096
+1,k-NN,3,3.3587
+1,k-NN,4,4.3492
+1,k-NN,5,3.3273
+1,k-NN,6,3.2512
+1,k-NN,7,3.24
+1,k-NN,8,3.3162
+1,k-NN,9,3.822
+1,k-NN,10,3.4169
+1,k-NN,11,3.2496
+1,k-NN,12,3.3296
+1,k-NN,13,4.0543
+1,k-NN,14,3.262
+1,k-NN,15,3.5195
+1,k-NN,16,3.3462
+1,k-NN,17,3.6832
+1,k-NN,18,3.6681
+1,k-NN,19,3.441
+1,k-NN,20,3.5113
+1,Arvore de Decisao,1,7.049
+1,Arvore de Decisao,2,7.2115
+1,Arvore de Decisao,3,7.0729
+1,Arvore de Decisao,4,7.6293
+1,Arvore de Decisao,5,7.3246
+1,Arvore de Decisao,6,9.5624
+1,Arvore de Decisao,7,7.216
+1,Arvore de Decisao,8,7.3518
+1,Arvore de Decisao,9,9.0351
+1,Arvore de Decisao,10,7.1558
+1,Arvore de Decisao,11,7.1087
+1,Arvore de Decisao,12,7.6124
+1,Arvore de Decisao,13,7.2173
+1,Arvore de Decisao,14,7.685
+1,Arvore de Decisao,15,7.1162
+1,Arvore de Decisao,16,7.3051
+1,Arvore de Decisao,17,7.214
+1,Arvore de Decisao,18,7.163
+1,Arvore de Decisao,19,6.9657
+1,Arvore de Decisao,20,7.5811
+2,SVM,1,53.2007
+2,SVM,2,54.373
+2,SVM,3,53.0452
+2,SVM,4,50.1663
+2,SVM,5,52.0025
+2,SVM,6,51.093
+2,SVM,7,51.2138
+2,SVM,8,51.5048
+2,SVM,9,52.5913
+2,SVM,10,54.1806
+2,SVM,11,54.1593
+2,SVM,12,53.1856
+2,SVM,13,49.6246
+2,SVM,14,47.5354
+2,SVM,15,55.183
+2,SVM,16,50.5701
+2,SVM,17,51.7307
+2,SVM,18,54.3132
+2,SVM,19,52.7116
+2,SVM,20,53.2561
+2,k-NN,1,3.3584
+2,k-NN,2,3.361
+2,k-NN,3,3.4092
+2,k-NN,4,3.3643
+2,k-NN,5,3.2981
+2,k-NN,6,3.2836
+2,k-NN,7,3.3213
+2,k-NN,8,3.331
+2,k-NN,9,3.3249
+2,k-NN,10,3.5581
+2,k-NN,11,3.4318
+2,k-NN,12,3.3543
+2,k-NN,13,3.3355
+2,k-NN,14,3.5446
+2,k-NN,15,4.1942
+2,k-NN,16,3.3722
+2,k-NN,17,3.301
+2,k-NN,18,3.5106
+2,k-NN,19,3.4487
+2,k-NN,20,3.5075
+2,Random Forest,1,285.9885
+2,Random Forest,2,273.4388
+2,Random Forest,3,292.7532
+2,Random Forest,4,287.1017
+2,Random Forest,5,284.4377
+2,Random Forest,6,274.7251
+2,Random Forest,7,278.2865
+2,Random Forest,8,273.8973
+2,Random Forest,9,288.5115
+2,Random Forest,10,284.3777
+2,Random Forest,11,282.9471
+2,Random Forest,12,272.2071
+2,Random Forest,13,270.8218
+2,Random Forest,14,282.9421
+2,Random Forest,15,275.9057
+2,Random Forest,16,282.4026
+2,Random Forest,17,270.6535
+2,Random Forest,18,286.2342
+2,Random Forest,19,272.4009
+2,Random Forest,20,275.8317
+2,Arvore de Decisao,1,9.3891
+2,Arvore de Decisao,2,10.9058
+2,Arvore de Decisao,3,9.7588
+2,Arvore de Decisao,4,9.2486
+2,Arvore de Decisao,5,9.2069
+2,Arvore de Decisao,6,10.0461
+2,Arvore de Decisao,7,10.9539
+2,Arvore de Decisao,8,9.3973
+2,Arvore de Decisao,9,10.6906
+2,Arvore de Decisao,10,10.147
+2,Arvore de Decisao,11,9.8537
+2,Arvore de Decisao,12,9.6294
+2,Arvore de Decisao,13,9.9368
+2,Arvore de Decisao,14,9.2674
+2,Arvore de Decisao,15,9.0249
+2,Arvore de Decisao,16,10.6118
+2,Arvore de Decisao,17,11.0508
+2,Arvore de Decisao,18,9.3785
+2,Arvore de Decisao,19,9.7541
+2,Arvore de Decisao,20,9.1796
+3,Random Forest,1,276.3971
+3,Random Forest,2,277.5312
+3,Random Forest,3,275.2744
+3,Random Forest,4,294.323
+3,Random Forest,5,277.4302
+3,Random Forest,6,282.3809
+3,Random Forest,7,277.2899
+3,Random Forest,8,277.3996
+3,Random Forest,9,268.1982
+3,Random Forest,10,277.2613
+3,Random Forest,11,277.0183
+3,Random Forest,12,276.2378
+3,Random Forest,13,276.8297
+3,Random Forest,14,280.7227
+3,Random Forest,15,282.4652
+3,Random Forest,16,275.2896
+3,Random Forest,17,269.8552
+3,Random Forest,18,277.9719
+3,Random Forest,19,278.9563
+3,Random Forest,20,272.6014
+3,Arvore de Decisao,1,7.4737
+3,Arvore de Decisao,2,7.1069
+3,Arvore de Decisao,3,8.15
+3,Arvore de Decisao,4,8.0333
+3,Arvore de Decisao,5,7.1319
+3,Arvore de Decisao,6,7.3329
+3,Arvore de Decisao,7,7.104
+3,Arvore de Decisao,8,7.069
+3,Arvore de Decisao,9,7.0214
+3,Arvore de Decisao,10,7.1208
+3,Arvore de Decisao,11,7.0619
+3,Arvore de Decisao,12,7.126
+3,Arvore de Decisao,13,7.1106
+3,Arvore de Decisao,14,7.0432
+3,Arvore de Decisao,15,7.0189
+3,Arvore de Decisao,16,7.0312
+3,Arvore de Decisao,17,7.2406
+3,Arvore de Decisao,18,7.043
+3,Arvore de Decisao,19,6.9553
+3,Arvore de Decisao,20,6.9807
+3,SVM,1,50.0444
+3,SVM,2,53.1153
+3,SVM,3,50.1121
+3,SVM,4,49.6815
+3,SVM,5,48.183
+3,SVM,6,50.8264
+3,SVM,7,47.6396
+3,SVM,8,48.7332
+3,SVM,9,47.1123
+3,SVM,10,51.0368
+3,SVM,11,50.3119
+3,SVM,12,50.272
+3,SVM,13,50.0484
+3,SVM,14,51.6813
+3,SVM,15,54.2751
+3,SVM,16,52.9474
+3,SVM,17,54.1769
+3,SVM,18,56.7423
+3,SVM,19,52.5816
+3,SVM,20,50.899
+3,k-NN,1,3.4445
+3,k-NN,2,3.5426
+3,k-NN,3,3.3685
+3,k-NN,4,3.7783
+3,k-NN,5,3.6766
+3,k-NN,6,4.5328
+3,k-NN,7,3.5314
+3,k-NN,8,3.3477
+3,k-NN,9,3.7103
+3,k-NN,10,3.3749
+3,k-NN,11,3.3251
+3,k-NN,12,3.4091
+3,k-NN,13,3.344
+3,k-NN,14,4.0116
+3,k-NN,15,3.3314
+3,k-NN,16,3.372
+3,k-NN,17,3.319
+3,k-NN,18,3.4008
+3,k-NN,19,3.6613
+3,k-NN,20,3.3523
+4,Arvore de Decisao,1,7.5827
+4,Arvore de Decisao,2,7.7775
+4,Arvore de Decisao,3,8.1236
+4,Arvore de Decisao,4,8.1396
+4,Arvore de Decisao,5,7.1045
+4,Arvore de Decisao,6,7.9896
+4,Arvore de Decisao,7,7.0611
+4,Arvore de Decisao,8,7.5076
+4,Arvore de Decisao,9,7.2622
+4,Arvore de Decisao,10,9.2019
+4,Arvore de Decisao,11,7.5495
+4,Arvore de Decisao,12,13.6717
+4,Arvore de Decisao,13,9.8959
+4,Arvore de Decisao,14,14.2064
+4,Arvore de Decisao,15,9.8977
+4,Arvore de Decisao,16,8.439
+4,Arvore de Decisao,17,8.15
+4,Arvore de Decisao,18,7.1667
+4,Arvore de Decisao,19,7.0177
+4,Arvore de Decisao,20,7.1074
+4,k-NN,1,3.2709
+4,k-NN,2,3.3268
+4,k-NN,3,3.3693
+4,k-NN,4,3.7173
+4,k-NN,5,3.4118
+4,k-NN,6,3.3324
+4,k-NN,7,3.457
+4,k-NN,8,3.3759
+4,k-NN,9,3.2917
+4,k-NN,10,3.3747
+4,k-NN,11,3.3733
+4,k-NN,12,3.7636
+4,k-NN,13,3.4126
+4,k-NN,14,3.3583
+4,k-NN,15,3.3431
+4,k-NN,16,3.6155
+4,k-NN,17,3.3689
+4,k-NN,18,3.3093
+4,k-NN,19,3.5525
+4,k-NN,20,3.3253
+4,Random Forest,1,872.2481
+4,Random Forest,2,875.2543
+4,Random Forest,3,904.4101
+4,Random Forest,4,875.0146
+4,Random Forest,5,868.2211
+4,Random Forest,6,885.0569
+4,Random Forest,7,878.8719
+4,Random Forest,8,889.5424
+4,Random Forest,9,877.0636
+4,Random Forest,10,868.9551
+4,Random Forest,11,877.3027
+4,Random Forest,12,874.1584
+4,Random Forest,13,877.0836
+4,Random Forest,14,879.334
+4,Random Forest,15,879.6319
+4,Random Forest,16,883.4491
+4,Random Forest,17,880.3306
+4,Random Forest,18,882.2054
+4,Random Forest,19,900.9183
+4,Random Forest,20,880.6256
+4,SVM,1,122.9931
+4,SVM,2,119.7573
+4,SVM,3,124.5852
+4,SVM,4,126.3845
+4,SVM,5,122.7415
+4,SVM,6,122.0099
+4,SVM,7,121.4087
+4,SVM,8,123.809
+4,SVM,9,125.5827
+4,SVM,10,121.2623
+4,SVM,11,124.1329
+4,SVM,12,124.3622
+4,SVM,13,123.6425
+4,SVM,14,122.1287
+4,SVM,15,122.3504
+4,SVM,16,121.2377
+4,SVM,17,123.9299
+4,SVM,18,121.9643
+4,SVM,19,120.4038
+4,SVM,20,124.2302
+5,SVM,1,54.8328
+5,SVM,2,51.8514
+5,SVM,3,52.1319
+5,SVM,4,51.1827
+5,SVM,5,53.6052
+5,SVM,6,51.6637
+5,SVM,7,51.317
+5,SVM,8,52.4416
+5,SVM,9,50.8766
+5,SVM,10,50.5863
+5,SVM,11,52.1317
+5,SVM,12,56.608
+5,SVM,13,55.2356
+5,SVM,14,52.2257
+5,SVM,15,52.6125
+5,SVM,16,50.5964
+5,SVM,17,51.842
+5,SVM,18,54.0625
+5,SVM,19,52.2614
+5,SVM,20,53.7975
+5,k-NN,1,3.7065
+5,k-NN,2,3.699
+5,k-NN,3,3.8072
+5,k-NN,4,3.8934
+5,k-NN,5,5.8224
+5,k-NN,6,3.956
+5,k-NN,7,4.4262
+5,k-NN,8,4.1511
+5,k-NN,9,4.1796
+5,k-NN,10,5.2714
+5,k-NN,11,4.3556
+5,k-NN,12,4.5375
+5,k-NN,13,4.4535
+5,k-NN,14,4.2878
+5,k-NN,15,4.3226
+5,k-NN,16,4.1953
+5,k-NN,17,4.2868
+5,k-NN,18,4.1737
+5,k-NN,19,4.1118
+5,k-NN,20,4.6522
+5,Random Forest,1,881.8685
+5,Random Forest,2,891.4698
+5,Random Forest,3,897.7911
+5,Random Forest,4,884.3018
+5,Random Forest,5,905.8457
+5,Random Forest,6,896.8489
+5,Random Forest,7,881.5548
+5,Random Forest,8,890.6687
+5,Random Forest,9,890.585
+5,Random Forest,10,954.7862
+5,Random Forest,11,889.2082
+5,Random Forest,12,906.0701
+5,Random Forest,13,929.1619
+5,Random Forest,14,1469.0139
+5,Random Forest,15,1088.3006
+5,Random Forest,16,881.3183
+5,Random Forest,17,876.1397
+5,Random Forest,18,873.6003
+5,Random Forest,19,889.1081
+5,Random Forest,20,883.7849
+5,Arvore de Decisao,1,9.9173
+5,Arvore de Decisao,2,9.9597
+5,Arvore de Decisao,3,11.2665
+5,Arvore de Decisao,4,10.7499
+5,Arvore de Decisao,5,9.9743
+5,Arvore de Decisao,6,9.9404
+5,Arvore de Decisao,7,10.1229
+5,Arvore de Decisao,8,10.5799
+5,Arvore de Decisao,9,9.9512
+5,Arvore de Decisao,10,9.9134
+5,Arvore de Decisao,11,10.6879
+5,Arvore de Decisao,12,10.872
+5,Arvore de Decisao,13,9.8485
+5,Arvore de Decisao,14,9.8952
+5,Arvore de Decisao,15,10.0243
+5,Arvore de Decisao,16,9.9647
+5,Arvore de Decisao,17,9.8948
+5,Arvore de Decisao,18,10.5127
+5,Arvore de Decisao,19,10.0045
+5,Arvore de Decisao,20,11.1432
+6,k-NN,1,3.6481
+6,k-NN,2,4.0473
+6,k-NN,3,3.6524
+6,k-NN,4,3.8874
+6,k-NN,5,3.8265
+6,k-NN,6,3.5961
+6,k-NN,7,3.6786
+6,k-NN,8,3.6819
+6,k-NN,9,3.6723
+6,k-NN,10,3.6327
+6,k-NN,11,3.9443
+6,k-NN,12,4.9056
+6,k-NN,13,3.478
+6,k-NN,14,5.3487
+6,k-NN,15,3.5881
+6,k-NN,16,3.5229
+6,k-NN,17,7.4988
+6,k-NN,18,6.0381
+6,k-NN,19,5.6715
+6,k-NN,20,5.6925
+6,Random Forest,1,872.0081
+6,Random Forest,2,887.2231
+6,Random Forest,3,885.243
+6,Random Forest,4,877.0565
+6,Random Forest,5,888.6712
+6,Random Forest,6,879.0085
+6,Random Forest,7,886.6975
+6,Random Forest,8,877.798
+6,Random Forest,9,880.2038
+6,Random Forest,10,901.1197
+6,Random Forest,11,881.0026
+6,Random Forest,12,872.7423
+6,Random Forest,13,873.9692
+6,Random Forest,14,871.3252
+6,Random Forest,15,874.0876
+6,Random Forest,16,899.6038
+6,Random Forest,17,906.0533
+6,Random Forest,18,885.6759
+6,Random Forest,19,891.5879
+6,Random Forest,20,902.7235
+6,Arvore de Decisao,1,7.834
+6,Arvore de Decisao,2,7.5838
+6,Arvore de Decisao,3,8.1562
+6,Arvore de Decisao,4,7.3867
+6,Arvore de Decisao,5,7.4884
+6,Arvore de Decisao,6,7.4632
+6,Arvore de Decisao,7,7.4753
+6,Arvore de Decisao,8,7.7284
+6,Arvore de Decisao,9,8.5811
+6,Arvore de Decisao,10,7.7608
+6,Arvore de Decisao,11,7.5849
+6,Arvore de Decisao,12,7.6932
+6,Arvore de Decisao,13,7.4578
+6,Arvore de Decisao,14,7.4655
+6,Arvore de Decisao,15,7.4696
+6,Arvore de Decisao,16,7.7745
+6,Arvore de Decisao,17,8.6086
+6,Arvore de Decisao,18,10.474
+6,Arvore de Decisao,19,8.7366
+6,Arvore de Decisao,20,10.0317
+6,SVM,1,64.3179
+6,SVM,2,65.7554
+6,SVM,3,56.2625
+6,SVM,4,54.9524
+6,SVM,5,55.3349
+6,SVM,6,54.1347
+6,SVM,7,56.9949
+6,SVM,8,58.877
+6,SVM,9,55.98
+6,SVM,10,57.2938
+6,SVM,11,57.4474
+6,SVM,12,57.2696
+6,SVM,13,58.2396
+6,SVM,14,58.0763
+6,SVM,15,56.2546
+6,SVM,16,56.2422
+6,SVM,17,58.6127
+6,SVM,18,56.7358
+6,SVM,19,58.0285
+6,SVM,20,57.2111
+7,k-NN,1,3.6493
+7,k-NN,2,3.8645
+7,k-NN,3,5.8232
+7,k-NN,4,5.0455
+7,k-NN,5,3.7653
+7,k-NN,6,3.5643
+7,k-NN,7,3.5616
+7,k-NN,8,3.5849
+7,k-NN,9,3.7629
+7,k-NN,10,3.5638
+7,k-NN,11,3.6357
+7,k-NN,12,3.575
+7,k-NN,13,3.5911
+7,k-NN,14,4.0385
+7,k-NN,15,3.5632
+7,k-NN,16,4.0296
+7,k-NN,17,3.5997
+7,k-NN,18,3.552
+7,k-NN,19,7.7189
+7,k-NN,20,7.187
+7,Random Forest,1,291.0573
+7,Random Forest,2,287.6451
+7,Random Forest,3,287.6588
+7,Random Forest,4,294.0302
+7,Random Forest,5,308.2702
+7,Random Forest,6,294.1081
+7,Random Forest,7,295.6364
+7,Random Forest,8,294.2497
+7,Random Forest,9,289.4315
+7,Random Forest,10,292.988
+7,Random Forest,11,289.9017
+7,Random Forest,12,296.6269
+7,Random Forest,13,293.4488
+7,Random Forest,14,291.1417
+7,Random Forest,15,292.1808
+7,Random Forest,16,290.9206
+7,Random Forest,17,289.206
+7,Random Forest,18,291.1662
+7,Random Forest,19,301.7318
+7,Random Forest,20,296.5545
+7,Arvore de Decisao,1,9.9898
+7,Arvore de Decisao,2,9.964
+7,Arvore de Decisao,3,10.137
+7,Arvore de Decisao,4,9.9521
+7,Arvore de Decisao,5,9.9183
+7,Arvore de Decisao,6,9.8403
+7,Arvore de Decisao,7,9.8799
+7,Arvore de Decisao,8,9.8791
+7,Arvore de Decisao,9,9.9233
+7,Arvore de Decisao,10,9.9424
+7,Arvore de Decisao,11,10.1075
+7,Arvore de Decisao,12,9.9624
+7,Arvore de Decisao,13,9.9729
+7,Arvore de Decisao,14,9.8239
+7,Arvore de Decisao,15,9.8318
+7,Arvore de Decisao,16,10.2435
+7,Arvore de Decisao,17,9.9152
+7,Arvore de Decisao,18,11.344
+7,Arvore de Decisao,19,10.1313
+7,Arvore de Decisao,20,9.9221
+7,SVM,1,116.4666
+7,SVM,2,120.9058
+7,SVM,3,115.9137
+7,SVM,4,117.33
+7,SVM,5,117.0179
+7,SVM,6,117.4191
+7,SVM,7,119.9965
+7,SVM,8,116.8552
+7,SVM,9,117.5761
+7,SVM,10,121.1055
+7,SVM,11,122.1386
+7,SVM,12,120.2743
+7,SVM,13,116.1374
+7,SVM,14,119.5939
+7,SVM,15,115.1765
+7,SVM,16,118.2218
+7,SVM,17,115.5198
+7,SVM,18,120.6253
+7,SVM,19,114.2865
+7,SVM,20,117.6758
+8,k-NN,1,3.7863
+8,k-NN,2,3.8847
+8,k-NN,3,4.9453
+8,k-NN,4,4.1048
+8,k-NN,5,4.0297
+8,k-NN,6,3.6402
+8,k-NN,7,3.5817
+8,k-NN,8,3.7016
+8,k-NN,9,3.5992
+8,k-NN,10,4.9634
+8,k-NN,11,4.1006
+8,k-NN,12,3.6929
+8,k-NN,13,3.5695
+8,k-NN,14,3.5852
+8,k-NN,15,4.2434
+8,k-NN,16,3.4315
+8,k-NN,17,3.4372
+8,k-NN,18,7.196
+8,k-NN,19,5.8806
+8,k-NN,20,6.5279
+8,SVM,1,122.6246
+8,SVM,2,122.6194
+8,SVM,3,118.7853
+8,SVM,4,124.7743
+8,SVM,5,116.4694
+8,SVM,6,116.7722
+8,SVM,7,117.929
+8,SVM,8,119.0626
+8,SVM,9,121.2173
+8,SVM,10,118.042
+8,SVM,11,117.5541
+8,SVM,12,117.875
+8,SVM,13,118.2632
+8,SVM,14,118.2248
+8,SVM,15,117.6279
+8,SVM,16,118.765
+8,SVM,17,120.4495
+8,SVM,18,120.4635
+8,SVM,19,120.0589
+8,SVM,20,120.7356
+8,Random Forest,1,286.7295
+8,Random Forest,2,288.1292
+8,Random Forest,3,287.2929
+8,Random Forest,4,288.3893
+8,Random Forest,5,285.6207
+8,Random Forest,6,291.6396
+8,Random Forest,7,289.2658
+8,Random Forest,8,291.4622
+8,Random Forest,9,294.2411
+8,Random Forest,10,291.0977
+8,Random Forest,11,292.3131
+8,Random Forest,12,293.3065
+8,Random Forest,13,288.5351
+8,Random Forest,14,291.6396
+8,Random Forest,15,287.1748
+8,Random Forest,16,284.0762
+8,Random Forest,17,287.8382
+8,Random Forest,18,290.1198
+8,Random Forest,19,286.1683
+8,Random Forest,20,285.2072
+8,Arvore de Decisao,1,10.2505
+8,Arvore de Decisao,2,11.3021
+8,Arvore de Decisao,3,11.1113
+8,Arvore de Decisao,4,9.9568
+8,Arvore de Decisao,5,10.9138
+8,Arvore de Decisao,6,10.2962
+8,Arvore de Decisao,7,9.8521
+8,Arvore de Decisao,8,10.0096
+8,Arvore de Decisao,9,9.9282
+8,Arvore de Decisao,10,10.2037
+8,Arvore de Decisao,11,10.013
+8,Arvore de Decisao,12,10.2426
+8,Arvore de Decisao,13,9.8815
+8,Arvore de Decisao,14,9.8649
+8,Arvore de Decisao,15,10.3144
+8,Arvore de Decisao,16,10.5377
+8,Arvore de Decisao,17,10.9144
+8,Arvore de Decisao,18,9.9183
+8,Arvore de Decisao,19,11.6793
+8,Arvore de Decisao,20,11.2143
+9,Arvore de Decisao,1,10.1732
+9,Arvore de Decisao,2,11.2062
+9,Arvore de Decisao,3,10.6543
+9,Arvore de Decisao,4,10.1606
+9,Arvore de Decisao,5,11.0264
+9,Arvore de Decisao,6,10.6933
+9,Arvore de Decisao,7,10.6667
+9,Arvore de Decisao,8,10.2548
+9,Arvore de Decisao,9,16.2801
+9,Arvore de Decisao,10,13.3567
+9,Arvore de Decisao,11,12.4161
+9,Arvore de Decisao,12,12.2806
+9,Arvore de Decisao,13,11.9599
+9,Arvore de Decisao,14,11.9292
+9,Arvore de Decisao,15,11.8958
+9,Arvore de Decisao,16,13.4783
+9,Arvore de Decisao,17,12.2377
+9,Arvore de Decisao,18,11.6398
+9,Arvore de Decisao,19,11.9087
+9,Arvore de Decisao,20,13.8575
+9,SVM,1,120.9184
+9,SVM,2,117.4364
+9,SVM,3,118.2379
+9,SVM,4,113.4513
+9,SVM,5,114.8421
+9,SVM,6,115.5456
+9,SVM,7,117.8493
+9,SVM,8,114.6066
+9,SVM,9,114.1202
+9,SVM,10,116.0598
+9,SVM,11,115.7957
+9,SVM,12,118.9867
+9,SVM,13,115.3608
+9,SVM,14,115.1702
+9,SVM,15,114.3193
+9,SVM,16,114.0928
+9,SVM,17,117.0633
+9,SVM,18,116.4284
+9,SVM,19,118.075
+9,SVM,20,118.4022
+9,Random Forest,1,290.3422
+9,Random Forest,2,290.2159
+9,Random Forest,3,290.1199
+9,Random Forest,4,290.3539
+9,Random Forest,5,290.4874
+9,Random Forest,6,298.5698
+9,Random Forest,7,288.3101
+9,Random Forest,8,295.2018
+9,Random Forest,9,292.611
+9,Random Forest,10,305.4208
+9,Random Forest,11,308.091
+9,Random Forest,12,292.9558
+9,Random Forest,13,289.8107
+9,Random Forest,14,287.6173
+9,Random Forest,15,287.3971
+9,Random Forest,16,291.8967
+9,Random Forest,17,307.8201
+9,Random Forest,18,289.0711
+9,Random Forest,19,290.5594
+9,Random Forest,20,293.5768
+9,k-NN,1,3.5651
+9,k-NN,2,3.724
+9,k-NN,3,3.579
+9,k-NN,4,3.6139
+9,k-NN,5,3.8592
+9,k-NN,6,3.5783
+9,k-NN,7,3.581
+9,k-NN,8,3.5138
+9,k-NN,9,3.4704
+9,k-NN,10,4.2341
+9,k-NN,11,4.1286
+9,k-NN,12,3.4959
+9,k-NN,13,3.5255
+9,k-NN,14,3.5734
+9,k-NN,15,4.8122
+9,k-NN,16,3.4717
+9,k-NN,17,3.5719
+9,k-NN,18,3.4636
+9,k-NN,19,3.4966
+9,k-NN,20,3.5021
+10,k-NN,1,3.8403
+10,k-NN,2,3.9522
+10,k-NN,3,4.2763
+10,k-NN,4,3.7078
+10,k-NN,5,3.5838
+10,k-NN,6,3.5711
+10,k-NN,7,3.5189
+10,k-NN,8,3.6037
+10,k-NN,9,3.6128
+10,k-NN,10,3.55
+10,k-NN,11,3.5329
+10,k-NN,12,3.4572
+10,k-NN,13,3.6557
+10,k-NN,14,4.006
+10,k-NN,15,3.4865
+10,k-NN,16,3.6784
+10,k-NN,17,3.5257
+10,k-NN,18,3.5377
+10,k-NN,19,4.2287
+10,k-NN,20,4.2268
+10,Arvore de Decisao,1,8.9429
+10,Arvore de Decisao,2,7.9195
+10,Arvore de Decisao,3,8.8296
+10,Arvore de Decisao,4,8.1662
+10,Arvore de Decisao,5,8.02
+10,Arvore de Decisao,6,8.7282
+10,Arvore de Decisao,7,7.9979
+10,Arvore de Decisao,8,7.9942
+10,Arvore de Decisao,9,8.3228
+10,Arvore de Decisao,10,8.5896
+10,Arvore de Decisao,11,8.1491
+10,Arvore de Decisao,12,7.8373
+10,Arvore de Decisao,13,7.7828
+10,Arvore de Decisao,14,7.7326
+10,Arvore de Decisao,15,8.1464
+10,Arvore de Decisao,16,8.5887
+10,Arvore de Decisao,17,8.3189
+10,Arvore de Decisao,18,8.8479
+10,Arvore de Decisao,19,7.5886
+10,Arvore de Decisao,20,7.6289
+10,SVM,1,131.5039
+10,SVM,2,136.8411
+10,SVM,3,130.8379
+10,SVM,4,131.7281
+10,SVM,5,138.3536
+10,SVM,6,135.4522
+10,SVM,7,131.0224
+10,SVM,8,129.6463
+10,SVM,9,129.8341
+10,SVM,10,137.8184
+10,SVM,11,135.9774
+10,SVM,12,127.4297
+10,SVM,13,133.4955
+10,SVM,14,130.0843
+10,SVM,15,133.3411
+10,SVM,16,133.857
+10,SVM,17,136.2791
+10,SVM,18,131.656
+10,SVM,19,137.9572
+10,SVM,20,137.7379
+10,Random Forest,1,294.8533
+10,Random Forest,2,289.7146
+10,Random Forest,3,290.4523
+10,Random Forest,4,291.2838
+10,Random Forest,5,313.0835
+10,Random Forest,6,303.7382
+10,Random Forest,7,290.8704
+10,Random Forest,8,291.7102
+10,Random Forest,9,292.1314
+10,Random Forest,10,291.0086
+10,Random Forest,11,288.113
+10,Random Forest,12,290.5585
+10,Random Forest,13,297.568
+10,Random Forest,14,291.1303
+10,Random Forest,15,302.597
+10,Random Forest,16,301.8896
+10,Random Forest,17,286.3122
+10,Random Forest,18,291.0281
+10,Random Forest,19,293.1437
+10,Random Forest,20,296.2198

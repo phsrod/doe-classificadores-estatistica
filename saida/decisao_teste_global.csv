@@ -1,0 +1,4 @@
+resposta,n_testes,n_rejeicoes,teste_global
+f1_macro,7,0,ANOVA
+acuracia,7,0,ANOVA
+tempo_ms,7,6,Friedman
