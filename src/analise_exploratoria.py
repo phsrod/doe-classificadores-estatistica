@@ -1,9 +1,8 @@
 """Análise exploratória: tabelas resumo, Shapiro-Wilk (resíduos e diferenças pareadas),
 regra de decisão ANOVA x Friedman por resposta, e gráficos.
 Entrada: resultados/experimento/resultados_brutos.csv (40 linhas: 10 blocos x 4 algoritmos)
-Saída: pasta saida/ (CSVs e PNGs)
+Saídas: tabelas em saida/csv/ e gráficos em saida/img/.
 """
-import os
 from itertools import combinations
 from pathlib import Path
 import numpy as np
@@ -15,8 +14,11 @@ import matplotlib.pyplot as plt
 
 ALPHA = 0.05
 CAMINHO_DADOS = Path(__file__).resolve().parent.parent / "resultados" / "experimento" / "resultados_brutos.csv"
-SAIDA = "saida"
-os.makedirs(SAIDA, exist_ok=True)
+SAIDA = Path("saida")
+SAIDA_CSV = SAIDA / "csv"
+SAIDA_IMG = SAIDA / "img"
+SAIDA_CSV.mkdir(parents=True, exist_ok=True)
+SAIDA_IMG.mkdir(parents=True, exist_ok=True)
 
 ORDEM = ["Arvore de Decisao", "Random Forest", "SVM", "k-NN"]
 RESPOSTAS = {"f1_macro": "F1-score macro", "acuracia": "Acurácia", "tempo_ms": "Tempo de treinamento (ms)"}
@@ -45,7 +47,7 @@ for resp in RESPOSTAS:
             "maximo": x.max(), "assimetria": stats.skew(x, bias=False),
         })
 resumo = pd.DataFrame(linhas)
-resumo.to_csv(f"{SAIDA}/tabela_resumo.csv", index=False)
+resumo.to_csv(SAIDA_CSV / "tabela_resumo.csv", index=False)
 
 # 2) Shapiro-Wilk + regra de decisão
 res_sw, decisoes = [], []
@@ -61,9 +63,9 @@ for resp in RESPOSTAS:
     decisoes.append({"resposta": resp, "n_testes": len(pv), "n_rejeicoes": n_rej,
                      "teste_global": "ANOVA" if n_rej == 0 else "Friedman"})
 sw = pd.DataFrame(res_sw)
-sw.to_csv(f"{SAIDA}/shapiro_wilk.csv", index=False)
+sw.to_csv(SAIDA_CSV / "shapiro_wilk.csv", index=False)
 dec = pd.DataFrame(decisoes)
-dec.to_csv(f"{SAIDA}/decisao_teste_global.csv", index=False)
+dec.to_csv(SAIDA_CSV / "decisao_teste_global.csv", index=False)
 
 # 3) Gráficos
 cores = ["#4C78A8", "#F58518", "#54A24B", "#B279A2"]
@@ -76,7 +78,7 @@ for a, (resp, nome) in zip(ax, RESPOSTAS.items()):
     a.set_title(nome); a.tick_params(axis="x", rotation=20)
     if resp == "tempo_ms":
         a.set_yscale("log")
-plt.tight_layout(); plt.savefig(f"{SAIDA}/boxplots.png", dpi=160); plt.close()
+plt.tight_layout(); plt.savefig(SAIDA_IMG / "boxplots.png", dpi=160); plt.close()
 
 fig, ax = plt.subplots(1, 3, figsize=(14, 4.2))
 for a, (resp, nome) in zip(ax, RESPOSTAS.items()):
@@ -87,7 +89,7 @@ for a, (resp, nome) in zip(ax, RESPOSTAS.items()):
     if resp == "tempo_ms":
         a.set_yscale("log")
 ax[0].legend(fontsize=8)
-plt.tight_layout(); plt.savefig(f"{SAIDA}/pareado_por_bloco.png", dpi=160); plt.close()
+plt.tight_layout(); plt.savefig(SAIDA_IMG / "pareado_por_bloco.png", dpi=160); plt.close()
 
 fig, ax = plt.subplots(2, 3, figsize=(13, 7))
 for j, resp in enumerate(RESPOSTAS):
@@ -95,7 +97,7 @@ for j, resp in enumerate(RESPOSTAS):
     t = RESPOSTAS[resp]
     ax[0, j].hist(r, bins=10, color="#4C78A8", alpha=.8); ax[0, j].set_title("Resíduos – " + t, fontsize=10)
     stats.probplot(r, dist="norm", plot=ax[1, j]); ax[1, j].set_title("Q-Q – " + t, fontsize=10)
-plt.tight_layout(); plt.savefig(f"{SAIDA}/residuos_hist_qq.png", dpi=160); plt.close()
+plt.tight_layout(); plt.savefig(SAIDA_IMG / "residuos_hist_qq.png", dpi=160); plt.close()
 
 pd.set_option("display.width", 220); pd.set_option("display.max_columns", 30)
 print("== RESUMO ==")

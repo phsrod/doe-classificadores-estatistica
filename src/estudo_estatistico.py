@@ -2,9 +2,9 @@
 Regra a priori (por resposta, decidida na exploratória):
   F1 e acurácia  -> ANOVA de medidas repetidas (GG) principal; Friedman como sensibilidade
   tempo          -> Friedman principal (ANOVA não aplicada); post-hoc Wilcoxon exato + Holm
-Entrada: resultados/experimento/resultados_brutos.csv   Saída: pasta saida/
+Entrada: resultados/experimento/resultados_brutos.csv
+Saídas: tabelas em saida/csv/ e gráficos em saida/img/.
 """
-import os
 from itertools import combinations, product
 from pathlib import Path
 import numpy as np
@@ -19,8 +19,11 @@ SEED = 42
 NPERM = 99_999
 NBOOT = 10_000
 CAMINHO_DADOS = Path(__file__).resolve().parent.parent / "resultados" / "experimento" / "resultados_brutos.csv"
-SAIDA = "saida"
-os.makedirs(SAIDA, exist_ok=True)
+SAIDA = Path("saida")
+SAIDA_CSV = SAIDA / "csv"
+SAIDA_IMG = SAIDA / "img"
+SAIDA_CSV.mkdir(parents=True, exist_ok=True)
+SAIDA_IMG.mkdir(parents=True, exist_ok=True)
 
 ORDEM = ["Arvore de Decisao", "Random Forest", "SVM", "k-NN"]
 RESP = {"f1_macro": "F1-score macro", "acuracia": "Acurácia", "tempo_ms": "Tempo de treinamento (ms)"}
@@ -164,10 +167,10 @@ glob["p_ajustado_holm"] = np.where(sec, np.nan, np.nan)
 glob.loc[sec, "p_ajustado_holm"] = holm(glob.loc[sec, "p_principal"])
 glob["rejeita_H0_5pct"] = np.where(sec, glob["p_ajustado_holm"], glob["p_principal"]) < ALPHA
 
-anova.to_csv(f"{SAIDA}/anova_rm.csv", index=False)
-fried.drop(columns="postos_medios").to_csv(f"{SAIDA}/friedman.csv", index=False)
-pares_df.to_csv(f"{SAIDA}/posthoc_pares.csv", index=False)
-glob.to_csv(f"{SAIDA}/testes_globais.csv", index=False)
+anova.to_csv(SAIDA_CSV / "anova_rm.csv", index=False)
+fried.drop(columns="postos_medios").to_csv(SAIDA_CSV / "friedman.csv", index=False)
+pares_df.to_csv(SAIDA_CSV / "posthoc_pares.csv", index=False)
+glob.to_csv(SAIDA_CSV / "testes_globais.csv", index=False)
 
 # ---------------- Gráficos ----------------
 cores = ["#4C78A8", "#F58518", "#54A24B", "#B279A2"]
@@ -184,7 +187,7 @@ for a, resp in zip(ax, RESP):
     else:
         a.set_title(RESP[resp] + " – média e IC 95%")
     a.set_xticks(range(4)); a.set_xticklabels(ORDEM, rotation=20)
-plt.tight_layout(); plt.savefig(f"{SAIDA}/ic_medias.png", dpi=160); plt.close()
+plt.tight_layout(); plt.savefig(SAIDA_IMG / "ic_medias.png", dpi=160); plt.close()
 
 fig, ax = plt.subplots(1, 3, figsize=(15, 4.4))
 for a, resp in zip(ax, RESP):
@@ -194,7 +197,7 @@ for a, resp in zip(ax, RESP):
     a.axvline(0, color="red", lw=1, ls="--")
     a.set_yticks(y); a.set_yticklabels(s.par, fontsize=7)
     a.set_title(RESP[resp] + "" + " – dif. média, IC bootstrap 95%", fontsize=9)
-plt.tight_layout(); plt.savefig(f"{SAIDA}/ic_diferencas.png", dpi=160); plt.close()
+plt.tight_layout(); plt.savefig(SAIDA_IMG / "ic_diferencas.png", dpi=160); plt.close()
 
 pd.set_option("display.width", 230); pd.set_option("display.max_columns", 30)
 print("== ANOVA RM =="); print(anova.round(5).to_string(index=False))

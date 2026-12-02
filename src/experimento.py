@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """
 Experimento: comparação de algoritmos de classificação supervisionada
 Base: UCI Rice (Cammeo and Osmancik), id 545 -- 3810 amostras, 7 atributos.
