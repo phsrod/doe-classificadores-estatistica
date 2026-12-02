@@ -11,7 +11,7 @@ Trabalho final de Estatística sobre Planejamento e Análise de Experimentos (Do
 | **Grupo (04)** | Luciano Sousa Barbosa, Pedro Henrique Silva Rodrigues e Tiago Lima de Moura |
 
 - [Repositório no GitHub](https://github.com/phsrod/doe-classificadores-estatistica)
-- [Apresentação de slides](https://docs.google.com/presentation/d/1PJP3FlEj2Pjs0GApPx80JldiHvDkG68o0TGjfhkRwVI/edit?usp=sharing)
+- [Apresentação de slides](https://docs.google.com/presentation/d/1TSNQaUbEqLKxnRUeEi9VhBYzXjxdkRV-ejaI3KhdjEA/edit?usp=sharing)
 - [Relatório no Overleaf](https://www.overleaf.com/project/6b0a12e294937c8033a5de02/share#c0e644034902c2291873c905abca18e23d6a1f3b561696be)
 
 ## Árvore de arquivos
