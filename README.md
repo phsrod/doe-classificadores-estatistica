@@ -1,6 +1,6 @@
 # Trabalho 05 — Comparação de classificadores supervisionados
 
-Trabalho final de Estatística sobre Planejamento e Análise de Experimentos (DoE). O estudo compara Árvore de Decisão, Random Forest, SVM com kernel RBF e k-NN na classificação das variedades de arroz Cammeo e Osmancik. A comparação usa validação cruzada estratificada e avalia F1 macro, acurácia e tempo de treinamento.
+Trabalho final de Estatística sobre Planejamento e Análise de Experimentos (DoE). O estudo compara Árvore de Decisão, Random Forest, SVM e k-NN na classificação das variedades de arroz Cammeo e Osmancik. A comparação usa validação cruzada estratificada e avalia F1 macro, acurácia e tempo de treinamento.
 
 | Informação | Detalhes |
 | --- | --- |
@@ -11,7 +11,7 @@ Trabalho final de Estatística sobre Planejamento e Análise de Experimentos (Do
 | **Grupo (04)** | Luciano Sousa Barbosa, Pedro Henrique Silva Rodrigues e Tiago Lima de Moura |
 
 - [Repositório no GitHub](https://github.com/phsrod/doe-classificadores-estatistica)
-- [Apresentação de slides](https://docs.google.com/presentation/d/1TSNQaUbEqLKxnRUeEi9VhBYzXjxdkRV-ejaI3KhdjEA/edit?usp=sharing)
+- [Apresentação de slides](https://docs.google.com/presentation/d/1lGr84jRF0OqOr47K0BeBCtUQ4q2cWcPh15xEJH6oeSE/edit?usp=sharing)
 - [Relatório no Overleaf](https://www.overleaf.com/project/6b0a12e294937c8033a5de02/share#c0e644034902c2291873c905abca18e23d6a1f3b561696be)
 
 ## Árvore de arquivos
@@ -24,7 +24,10 @@ Trabalho final de Estatística sobre Planejamento e Análise de Experimentos (Do
 ├── dataset/                          # Dados de entrada do experimento
 │   └── Rice_Cammeo_Osmancik.arff     # Base de dados das variedades de arroz
 ├── docs/                             # Documentação do trabalho
-│   └── relatório/                    # Pasta reservada para o relatório
+│   ├── relatório/                    # Pasta reservada para o relatório
+│   │    └── Relatorio_Estatistica_TrabalhoFinal_Grupo4.pdf # Relatório em PDF
+│   └── slides/                       # Pasta reservada para a apresentação de slides
+│        └── apresentacao_estatistica_classificadores_v3.pdf # Apresentação de slides em PDF
 ├── resultados/                       # Registros da execução do experimento
 │   └── experimento/                  # Arquivos da execução usada nas análises
 │       ├── ambiente.json             # Versões, hardware e parâmetros da execução
